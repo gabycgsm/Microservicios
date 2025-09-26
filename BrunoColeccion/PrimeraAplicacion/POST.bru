@@ -1,0 +1,23 @@
+meta {
+  name: POST
+  type: http
+  seq: 1
+}
+
+post {
+  url: http://localhost:8081/api/v2/servicioPersona/persona?nombre=Silvia
+  body: text
+  auth: inherit
+}
+
+params:query {
+  nombre: Silvia
+}
+
+body:text {
+  nombre=Gaby
+}
+
+vars:pre-request {
+  nombre: Cris
+}

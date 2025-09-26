@@ -1,0 +1,15 @@
+meta {
+  name: mostrarDatosMapper
+  type: http
+  seq: 5
+}
+
+get {
+  url: http://localhost:8080/datosMapper/sql
+  body: none
+  auth: inherit
+}
+
+settings {
+  encodeUrl: true
+}

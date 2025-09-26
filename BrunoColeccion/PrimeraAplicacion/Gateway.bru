@@ -1,0 +1,20 @@
+meta {
+  name: Gateway
+  type: http
+  seq: 3
+}
+
+get {
+  url: http://localhost:8086/primerservicio/datos/1
+  body: none
+  auth: basic
+}
+
+auth:basic {
+  username: admin
+  password: 1234
+}
+
+settings {
+  encodeUrl: true
+}

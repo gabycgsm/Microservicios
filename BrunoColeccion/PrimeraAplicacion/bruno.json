@@ -1,0 +1,9 @@
+{
+  "version": "1",
+  "name": "PrimeraAplicacion",
+  "type": "collection",
+  "ignore": [
+    "node_modules",
+    ".git"
+  ]
+}

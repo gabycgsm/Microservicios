@@ -1,0 +1,20 @@
+meta {
+  name: Crear categoria
+  type: http
+  seq: 2
+}
+
+post {
+  url: http://localhost:8081/datos/crearCategoria?id=4&descripcion=Transporte
+  body: none
+  auth: inherit
+}
+
+params:query {
+  id: 4
+  descripcion: Transporte
+}
+
+settings {
+  encodeUrl: true
+}
